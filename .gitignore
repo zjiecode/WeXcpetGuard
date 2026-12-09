@@ -1,0 +1,15 @@
+# Build products and generated previews
+/.build/
+/.swiftpm/
+/DerivedData/
+/dist/
+/previews/
+
+# Local macOS and Xcode files
+.DS_Store
+xcuserdata/
+*.xcuserstate
+
+# Local settings and monitoring history
+push.json
+history.sqlite3*
