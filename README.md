@@ -13,6 +13,28 @@
 - **WxPusher 提醒** · 支持填入极简推送令牌 SPT、发送测试消息，以及为持续中的异常重试离线推送。
 - **登录时启动** · 可在设置中开启，登录后自动开始后台监测。
 
+## 界面截图
+
+### 菜单栏
+
+<img src="assets/screenshots/menu-bar.png" width="660" alt="macOS 菜单栏显示盾牌图标和 36°C 的 CPU 温度">
+
+### 温度概览
+
+<img src="assets/screenshots/overview.png" width="720" alt="唯许电脑守护概览页，显示 CPU 温度、系统热状态和温度曲线">
+
+### 异常历史
+
+展开 CPU 压测记录，可以看到测试进程、PID、峰值占用、恢复时间和推送结果。
+
+<img src="assets/screenshots/history.png" width="720" alt="异常历史中展开的 CPU 压测记录，标出 ThermalCPUCheck 和 WxPusher 受理状态">
+
+### WxPusher 实收告警
+
+早期版本在 CPU 压测时发送的实际告警。
+
+<img src="assets/screenshots/wxpusher-alert.png" width="760" alt="WxPusher 客户端收到 CPU 持续高负载告警，正文包含温度、CPU 占用和进程信息">
+
 ## 安装与使用
 
 应用面向 macOS 13 及以上。安装包面向 Apple Silicon，已在 M4 Pro 和 macOS 15.7.4 上验证。CPU 温度取可读的已识别 CPU 测点中的最高值，具体测点随机器和读数而变。遇到不可用的测点时，温度显示「—」，系统热状态和 CPU 负载仍可监测。
